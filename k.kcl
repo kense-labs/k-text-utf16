@@ -1,6 +1,6 @@
 package {
     name = "text_utf16"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0027 K 双字节编码转换 (基础库 / 文本处理)"
